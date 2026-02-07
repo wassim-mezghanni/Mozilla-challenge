@@ -1,0 +1,13 @@
+# AI & Agentic Frameworks
+any-llm
+any-agent
+tinyagent
+
+# MCP Servers (Python based)
+mcp-server-fetch
+mcp-server-git
+mcp-server-sqlite
+
+# Local Inference & Sovereignty
+av-harbor
+sqlite-vec
