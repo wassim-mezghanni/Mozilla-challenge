@@ -1,0 +1,7 @@
+# MCP configuration for Universal Web Agent
+[mcp]
+servers = [
+  { name = "firefox-devtools", command = "npx", args = ["-y", "firefox-devtools-mcp"] },
+  { name = "fetch", command = "uvx", args = ["mcp-server-fetch"] },
+  { name = "filesystem", command = "npx", args = ["-y", "@modelcontextprotocol/server-filesystem", "./memory"] }
+]
